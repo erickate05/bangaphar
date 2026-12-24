@@ -1,0 +1,14 @@
+BANGAPHAR - maquette de gestion de pharmacie
+
+Ouvrir index.html dans un navigateur (fonctionne sans connexion).
+GitHub Pages : mettre tout le contenu de ce dossier a la racine du depot, puis Settings > Pages.
+
+index.html      structure
+css/style.css   couleurs et mise en page
+js/donnees.js   medicaments, prix et ventes d'exemple
+js/app.js       ecrans et actions
+js/exports.js   factures PDF, rapports PDF et Excel
+js/logo.js      logo utilise dans les PDF et l'Excel
+lib/            jsPDF, AutoTable et ExcelJS (licence MIT)
+
+Photos : Wikimedia Commons. Garder les credits visibles (ecran Parametres).
